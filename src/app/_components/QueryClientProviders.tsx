@@ -5,13 +5,13 @@ import { trpc } from "@/client/trpc"; // ✅ WAJIB dari sini
 import { QueryClientProvider } from "@tanstack/react-query";
 
 export function Providers({ children }: { children: React.ReactNode }) {
-  return (
-    <QueryClientProvider client={queryClient}>
-      <trpc.Provider client={trpcClient} queryClient={queryClient}>
-        {children}
-      </trpc.Provider>
-    </QueryClientProvider>
-  );
+    return (
+        <QueryClientProvider client={queryClient}>
+            <trpc.Provider client={trpcClient} queryClient={queryClient}>
+                {children}
+            </trpc.Provider>
+        </QueryClientProvider>
+    );
 }
 /* di layout.tsx tinggal buat seperti ini
    <html lang="en">
